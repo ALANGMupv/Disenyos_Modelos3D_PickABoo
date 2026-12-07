@@ -1,0 +1,9 @@
+//Maya 2024 Project Definition
+// Proyecto mínimo para que las texturas (rutas relativas "sourceimages/...") carguen en cualquier PC:
+// File > Set Project... y elegir esta carpeta (ExteriorCementerio).
+
+workspace -fr "scene" ".";
+workspace -fr "sourceImages" "sourceimages";
+workspace -fr "images" "images";
+workspace -fr "fbx" ".";
+workspace -fr "FBX export" ".";
