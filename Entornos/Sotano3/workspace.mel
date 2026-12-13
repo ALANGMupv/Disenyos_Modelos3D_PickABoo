@@ -1,0 +1,5 @@
+//Maya 2027 Project Definition
+
+workspace -fr "scene" ".";
+workspace -fr "particles" "particles";
+workspace -fr "sourceImages" "Texturas";
